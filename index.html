@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineSphere | Static Showcase</title>
+    <link rel="stylesheet" href="style.css?v=preview1">
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="header">
+        <a href="#home" class="logo">
+            Cine<span>Sphere</span>
+        </a>
+        <nav class="navbar">
+            <a href="#home">Home</a>
+            <a href="#categories">Categories</a>
+            <a href="#movies">Movies</a>
+            <a href="#food">Food & Drinks</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="hero-subtitle">WELCOME TO CINEMASPHERE</p>
+            <h1>
+                Experience Movies
+                <span>Like Never Before</span>
+            </h1>
+            <p>
+                Discover amazing movies, choose your favourite seats
+                and enjoy an unforgettable cinema experience.
+            </p>
+            <a href="#movies" class="gold-button">
+                Explore Movies
+            </a>
+            <p class="preview-note">Classroom project preview. The catalogue is a saved snapshot; live bookings, payments and admin features run in the local PHP/MySQL application.</p>
+        </div>
+    </section>
+    <!-- CATEGORIES -->
+    <section class="categories section" id="categories">
+        <div class="section-heading">
+            <p>EXPLORE BY GENRE</p>
+            <h2>Movie Categories</h2>
+        </div>
+        <div class="category-buttons" id="category-buttons">
+            <button type="button" class="category-btn active" data-category="All">
+                All Movies
+            </button>
+            <button type="button" class="category-btn" data-category="Action & Adventure">
+                Action & Adventure
+            </button>
+            <button type="button" class="category-btn" data-category="Comedy">
+                Comedy
+            </button>
+            <button type="button" class="category-btn" data-category="Animation & Family">
+                Animation & Family
+            </button>
+            <button type="button" class="category-btn" data-category="Drama & Romance">
+                Drama & Romance
+            </button>
+            <button type="button" class="category-btn" data-category="Thriller, Crime & Mystery">
+                Thriller, Crime & Mystery
+            </button>
+        </div>
+    </section>
+    <!-- NOW SHOWING MOVIES -->
+    <section class="movies-section section" id="movies">
+        <div class="section-heading">
+            <p>FIND YOUR NEXT FAVOURITE</p>
+            <h2>Now Showing</h2>
+        </div>
+        <div class="movie-search-wrapper">
+            <input
+                type="search"
+                id="movie-search"
+                placeholder="Search movies..."
+                aria-label="Search movies"
+            >
+        </div>
+        <div id="recent-section" hidden><h3 class="recent-heading">Recent Releases</h3><div class="movie-container" id="recent-container"></div></div>
+        <div class="movie-container" id="movie-container">
+            <!-- Movies are displayed by JavaScript -->
+        </div>
+    </section>
+    <!-- UPCOMING MOVIES -->
+    <section class="upcoming-section section" id="upcoming">
+        <div class="section-heading">
+            <p>COMING SOON</p>
+            <h2>Upcoming Movies</h2>
+        </div>
+        <div class="upcoming-container" id="upcoming-container">
+            <!-- Upcoming movies are displayed by JavaScript -->
+        </div>
+    </section>
+    <!-- FOOD AND DRINKS -->
+    <section class="food-section section" id="food">
+        <div class="section-heading">
+            <p>MAKE YOUR EXPERIENCE BETTER</p>
+            <h2>Food & Drinks</h2>
+        </div>
+        <div class="food-container" id="food-container">
+            <!-- Food items are displayed by JavaScript -->
+        </div>
+    </section>
+    <!-- ABOUT -->
+    <section class="about-section section" id="about">
+
+        <div class="section-heading">
+            <p>ABOUT US</p>
+            <h2>Welcome to CineSphere</h2>
+        </div>
+
+        <div class="about-content">
+            <p>
+                CineSphere is a smart cinema management experience
+                designed to make movie booking simple and convenient.
+                Explore movies, select your preferred cinema branch
+                and hall, choose your seats and enjoy your favourite
+                food and drinks.
+            </p>
+        </div>
+
+    </section>
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-content">
+            <h2>Cine<span>Sphere</span></h2>
+
+            <p>
+                Your destination for movies, entertainment
+                and unforgettable cinema experiences.
+            </p>
+
+            <p class="copyright">
+                &copy; 2026 CineSphere. All Rights Reserved.
+            </p>
+        </div>
+
+    </footer>
+
+
+    <div class="modal" id="schedule-modal" role="dialog" aria-modal="true" aria-labelledby="schedule-title">
+        <div class="modal-content schedule-content">
+            <button type="button" class="close-modal" id="close-schedule" aria-label="Close schedule">&times;</button>
+            <div class="modal-heading"><h2 id="schedule-title">Movie Showtimes</h2><p id="schedule-summary" role="status"></p></div>
+            <div id="movie-schedule"></div>
+        </div>
+    </div>
+    <script src="catalog.js"></script>
+    <script src="script.js?v=preview1"></script>
+</body>
+</html>
